@@ -4,7 +4,6 @@
     <img src="assets/cubicle.svg" alt="An empty isometric cubicle" width="160">
   </picture>
   <h1>Cube Farm</h1>
-  <p>Optimize your employees in an ever changing corporate world.</p>
   <p><a href="https://cubefarm.vercel.app">Play Cube Farm</a></p>
 </div>
 
